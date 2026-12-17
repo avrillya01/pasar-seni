@@ -1,0 +1,18 @@
+# File dan folder yang TIDAK BOLEH dikirim ke Docker saat build.
+
+# Rahasia: tidak boleh masuk image
+.env
+
+# Riwayat Git dan dokumen, tidak dibutuhkan aplikasi
+.git
+.gitignore
+docs
+screenshots
+
+# Virtual environment Windows dan file sementara Python
+.venv
+__pycache__
+*.pyc
+
+# Database lokal: data tidak boleh ikut terbawa ke image
+data

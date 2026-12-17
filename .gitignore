@@ -1,0 +1,15 @@
+# Virtual environment Python (bisa dibuat ulang dengan: py -m venv .venv)
+.venv/
+
+# Database SQLite berisi data, bukan kode. Dibuat otomatis saat aplikasi jalan.
+data/
+
+# File sementara buatan Python
+__pycache__/
+*.pyc
+
+# File rahasia (dipakai di tahap hardening). Tidak boleh masuk GitHub.
+.env
+
+# Laporan tugas berisi data pribadi (nama, NIM). Dikumpulkan terpisah, bukan lewat GitHub.
+laporan/
